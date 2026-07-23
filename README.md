@@ -1,3 +1,7 @@
-# stackblitz-starters-8avdsq4g
+# Abey O Mario
 
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/workandsocial-commits/stackblitz-starters-8avdsq4g)
+A retro-inspired platformer built in HTML5 Canvas.
+
+Status: In Development
+
+Current Version: v0.1
